@@ -37,12 +37,12 @@ sparse iteration model.
   <li><a href="https://scholar.google.com/citations?user=SFZbCC0AAAAJ&hl=en">Sai Gautham Ravipati</a> (with Priyanka Raina)</li>
   <li><a href="https://ajroot.pl/">Alexander Root</a></li>
   <li><a href="https://shivsundram.github.io/">Shiv Sundram</a></li>
-  <li><a href="https://sillycross.github.io/about/">Haoran Xu</a></li>
   <li><a href="https://bobbyy.org/">Bobby Yan</a></li>
 </ul>
 
 <h2 class="tableheading">Alumni</h2>
 <ul>
+  <li><a href="https://sillycross.github.io/about/">Haoran Xu</a>, Databricks</li>
   <li><a href="https://cutfree.net/">Scott Kovach</a></li>
   <li><a href="https://rohany.github.io/">Rohan Yadav</a> (with Alex Aiken), Anthropic</li>
   <li><a href="https://weiya711.github.io/">Olivia Hsu</a> (with Kunle Olukotun), assistant professor, CMU.</li>
